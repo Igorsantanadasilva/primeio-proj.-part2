@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobilidade Elétrica em SP</title>
+    <style>
+        body {
+            background-image: url('Estação Mercado - Parque Dom Pedro II do Expresso Tiradentes (interior).jpg');
+            background-size: cover;
+            background-position: center;
+            background-color: rgb(0, 3, 9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #ed0909;
+            font-size: 70px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+        }
+
+        p {
+            color: #0ae260;
+            font-size: 25px;
+            text-align: center;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+
+        img {
+            border-radius: 20px;
+            margin: 20px;
+            box-shadow: 15px 15px 10px #bc0615;
+        }
+
+        a {
+            margin: 15px;
+            text-decoration: none;
+            background-color: #ed0909;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        a:hover {
+            background-color: #a30707;
+        }
+
+        #topo {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #ed0909;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            box-shadow: 0 0 10px #bc0606;
+            z-index: 999;
+            display: none;
+        }
+
+        #topo:hover {
+            background-color: #a30707;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Transporte Limpo em São Paulo</h1>
+
+    <p>
+        São Paulo tem investido em diferentes formas de transporte com baixa ou zero emissão de poluentes.<br><br>
+        Os trólebus, por exemplo, utilizam energia elétrica proveniente da rede aérea e não emitem gases<br>
+        poluentes durante a operação. Já os novos ônibus elétricos e híbridos vêm ganhando espaço no sistema<br>
+        da SPTrans, especialmente nas regiões centrais e corredores como o Expresso Tiradentes.<br><br>
+        A mobilidade sustentável é o caminho para um futuro com menos poluição e mais eficiência nos deslocamentos urbanos.
+    </p>
+
+    <img src="unnamed.jpg" alt="Ônibus Elétrico SP" height="300" width="400">
+    <img src="aquiii.jpg" alt="Trólebus Antigo" height="300" width="400">
+
+    <!-- Navegação entre páginas -->
+    <a href="index.html">Página Inicial</a>
+    <a href="pagina2.html">← Página Anterior</a>
+
+    <!-- Botão de voltar ao topo -->
+    <button id="topo" onclick="voltarAoTopo()">⬆ Voltar ao Topo</button>
+
+    <script>
+        function voltarAoTopo() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        window.onscroll = function () {
+            let botao = document.getElementById("topo");
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                botao.style.display = "block";
+            } else {
+                botao.style.display = "none";
+            }
+        };
+    </script>
+
+</body>
+</html>
